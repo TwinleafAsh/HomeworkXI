@@ -1,0 +1,12 @@
+# Private: never in the public repo
+scraper/
+raw/
+db/*.duckdb
+out/
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Private context
+CLAUDE.md
