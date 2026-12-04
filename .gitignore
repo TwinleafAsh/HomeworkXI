@@ -10,3 +10,7 @@ __pycache__/
 
 # Private context
 CLAUDE.md
+
+# Private: personal settings and the source-specific reader
+config.local.json
+parse/rsc.py
