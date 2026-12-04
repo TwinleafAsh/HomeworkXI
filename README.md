@@ -1,4 +1,4 @@
-# Cricket Analyst
+# HomeworkXI - A Personal Cricket Analyst
 
 A local, LLM-assisted analyst for amateur T20 cricket. It turns ball-by-ball scorecard data into
 validated stats, then lets a local model answer questions like *"What are my weaknesses as a batter?"*
